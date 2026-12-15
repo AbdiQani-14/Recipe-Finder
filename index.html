@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RECIPE</title>
+    <link rel="stylesheet" a href="index.css">
+</head>
+
+<body>
+    <div class="container">
+
+        <h2>Recipe finder </h2>
+        <p>search mouth watering to stitsfy your craving </p>
+        <div class="searchBox">
+            <input type="text" placeholder="search for recipes" id="searchInput">
+
+            <!--     <button onclick="searchRecipes()">Search</button> -->
+
+            <button onclick="searchRecipes()">Search</button>
+        </div>
+    </div>
+    <div class="recipes" id="recipes"></div>
+    <div class="notFound" id="notFound">search your favorite recipes</div>
+
+
+    <div class="popup-card" id="popupCard">
+        <button onclick="close-btn">Close</button>
+        <h3 id="recipeTittle"></h3>
+        <p id="recipeDetails">
+
+        </p>
+    </div>
+    <script src="index.js"></script>
+</body>
+
+</html>

@@ -74,7 +74,7 @@
 
           })
 
-      console.log(vieweRecipes)
+
 
 
 

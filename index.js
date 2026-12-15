@@ -74,6 +74,8 @@
 
           })
 
+      console.log(vieweRecipes)
+
 
 
   }
